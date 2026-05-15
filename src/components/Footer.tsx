@@ -31,7 +31,6 @@ function Footer() {
                     "
                 >
 
-                    {/* ESQUERDA */}
                     <div>
                         <h2 className="text-[#f5efdf] text-xl font-black">
                             🌿 Grimório Verde
@@ -42,7 +41,6 @@ function Footer() {
                         </p>
                     </div>
 
-                    {/* DIREITA */}
                     <button
                         className="
                             text-2xl

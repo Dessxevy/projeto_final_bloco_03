@@ -1,6 +1,25 @@
+import { useState } from "react";
+import FormCategorias from "../components/categorias/FormCategorias";
+import ModalCategorias from "../components/categorias/ModalCategorias";
+import Navbar from "../components/Navbar"
+
 function Home() {
+    const [modal, setModal] = useState(false);
+
     return (
         <section className="relative w-full min-h-screen overflow-hidden">
+
+            <Navbar abrirModal={() => setModal(true)} />
+
+            <ModalCategorias
+                abrir={modal}
+                fechar={() => setModal(false)}
+            >
+                <FormCategorias
+                    buscarMedicamentos={() => {}}
+                    fechar={() => setModal(false)}
+                />
+            </ModalCategorias>
 
             {/* FUNDO */}
             <img
@@ -85,7 +104,6 @@ function Home() {
                             "
                         />
 
-                        {/* TEXTO */}
                         <p
                             className="
                                 mt-8
@@ -102,7 +120,6 @@ function Home() {
                             e tranquilidade para o seu dia.
                         </p>
 
-                        {/* BENEFÍCIOS */}
                         <div
                             className="
                                 flex
