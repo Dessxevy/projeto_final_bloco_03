@@ -1,6 +1,6 @@
 function Home() {
     return (
-       <section className="relative w-full h-screen overflow-hidden">
+        <section className="relative w-full min-h-screen overflow-hidden">
 
             {/* FUNDO */}
             <img
@@ -113,11 +113,11 @@ function Home() {
                         >
 
                             <div>
-                                <h3 className="text-[#0e351b]font-semibold text-lg">
+                                <h3 className="text-[#0e351b] font-bold text-lg">
                                     🌿 Natural
                                 </h3>
 
-                                <p className="text-[#0e351b] mt-1">
+                                <p className="text-[#0e351b] font-semibold mt-1">
                                     Ingredientes leves
                                     e confiáveis.
                                 </p>
@@ -125,11 +125,11 @@ function Home() {
 
 
                             <div>
-                                <h3 className="text-[#0e351b] font-semibold text-lg">
+                                <h3 className="text-[#0e351b] font-bold text-lg">
                                     🌿 Acolhedor
                                 </h3>
 
-                                <p className="text-[#0e351b] mt-1">
+                                <p className="text-[#0e351b] font-semibold mt-1">
                                     Bem-estar pensado
                                     com carinho.
                                 </p>
